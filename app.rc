@@ -1,0 +1,2 @@
+// Embed the application manifest (visual styles + DPI awareness).
+1 24 "app.manifest"
